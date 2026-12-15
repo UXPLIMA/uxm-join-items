@@ -1,0 +1,55 @@
+name: uxmJoinItems
+version: '${version}'
+main: com.uxplima.joinitems.bootstrap.JoinItemsPlugin
+api-version: '26.2'
+authors: ['UXPLIMA']
+description: 'The lobby hotbar: every item, trigger and action defined in a file.'
+website: 'https://www.uxplima.com'
+folia-supported: true
+
+dependencies:
+  server:
+    WorldGuard:
+      load: BEFORE
+      required: false
+    uxmEssentials:
+      load: BEFORE
+      required: false
+    PlaceholderAPI:
+      load: BEFORE
+      required: false
+    Vault:
+      load: BEFORE
+      required: false
+    mcMMO:
+      load: BEFORE
+      required: false
+
+permissions:
+  uxmjoinitems.language:
+    description: 'Read this plugin in a language of your own.'
+    default: true
+  uxmjoinitems.admin.language:
+    description: Set or clear the language another player reads
+    default: op
+  uxmjoinitems.admin.*:
+    description: Everything an operator does with this plugin
+    default: op
+  uxmjoinitems.admin.give:
+    description: Give a player the items they get on join
+    default: op
+  uxmjoinitems.admin.giveall:
+    description: Give every player online the items they get on join
+    default: op
+  uxmjoinitems.admin.clear:
+    description: Take the join items off a player
+    default: op
+  uxmjoinitems.admin.doctor:
+    description: Ask how this plugin is
+    default: op
+  uxmjoinitems.admin.version:
+    description: Read the version this server runs
+    default: op
+  uxmjoinitems.admin.reload:
+    description: Read the configuration again
+    default: op
