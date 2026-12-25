@@ -83,7 +83,17 @@ public enum Keys implements MessageKey {
     DOCTOR_WELL("admin.doctor.well", "<tag:'ITEMS'> <body>Everything answered."),
     DOCTOR_UNWELL(
             "admin.doctor.unwell",
-            "<etag:'ERROR'> <body>Something is wrong above. The console carries the whole of it.");
+            "<etag:'ERROR'> <body>Something is wrong above. The console carries the whole of it."),
+    DOCTOR_CHECK_CONTENT("admin.doctor.check.content", "content"),
+    DOCTOR_CHECK_PLACEHOLDERS("admin.doctor.check.placeholders", "placeholders"),
+    DOCTOR_CONTENT_NONE("admin.doctor.content.none", "no join item was read, so new players get nothing"),
+    DOCTOR_CONTENT_READ("admin.doctor.content.read", "<count> read"),
+    DOCTOR_PLACEHOLDERS_PUBLISHED("admin.doctor.placeholders.published", "published"),
+    DOCTOR_PLACEHOLDERS_ABSENT(
+            "admin.doctor.placeholders.absent",
+            "PlaceholderAPI is not on this server, so our placeholders show nothing; the rest works");
+    public static final String DOCTOR_CHECKS = "admin.doctor.check";
+
     private final String path;
     private final String defaultTemplate;
 
